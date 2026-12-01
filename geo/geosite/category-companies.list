@@ -113,7 +113,6 @@ DOMAIN,app-site-association.cdn-apple.com
 DOMAIN,appldnld.apple.com
 DOMAIN,appldnld.g.aaplimg.com
 DOMAIN,apple-tv-plus-press.apple.com
-DOMAIN,apple.com.akadns.net
 DOMAIN,appleid.cdn-apple.com
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
@@ -210,7 +209,6 @@ DOMAIN,cn.windowssearch.com
 DOMAIN,collaborate.download.prss.microsoft.com
 DOMAIN,collaborateppe.download.prss.microsoft.com
 DOMAIN,communities.apple.com
-DOMAIN,configuration-lb.ls-apple.com.akadns.net
 DOMAIN,configuration.apple.com
 DOMAIN,configuration.apple.com.akadns.net
 DOMAIN,configuration.ls.apple.com
@@ -612,7 +610,6 @@ DOMAIN,psg-int-centralus.cloudapp.net
 DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,publicassets.cdn-apple.com
 DOMAIN,publicca.googleapis.com
-DOMAIN,push-apple.com.akadns.net
 DOMAIN,qiao-cn.com
 DOMAIN,qpx.googleflights.net
 DOMAIN,qualcomm.sc.omtrdc.net
@@ -965,7 +962,6 @@ DOMAIN,wwis-dubc1-vip96.adobe.com
 DOMAIN,wwis-dubc1-vip97.adobe.com
 DOMAIN,wwis-dubc1-vip98.adobe.com
 DOMAIN,wwis-dubc1-vip99.adobe.com
-DOMAIN,www-cdn.icloud.com.akadns.net
 DOMAIN,www-google-analytics.l.google.com
 DOMAIN,www-googletagmanager.l.google.com
 DOMAIN,www.apple.com
